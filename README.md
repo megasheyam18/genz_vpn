@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Flutter
 
 A modern Flutter-based mobile application utilizing the latest mobile development technologies and tools for building responsive cross-platform applications.
@@ -110,3 +111,6 @@ flutter build ios --release
 - Styled with Material Design
 
 Built with ❤️ on Rocket.new
+=======
+# genz_vpn
+>>>>>>> c556f05640cd865c83f8301a1b51f18157aa30b0
