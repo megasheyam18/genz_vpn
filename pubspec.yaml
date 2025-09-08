@@ -26,6 +26,12 @@ dependencies:
   webview_flutter: ^4.4.2
   package_info_plus: ^8.3.1
   url_launcher: ^6.2.2
+  
+  # VPN functionality
+  openvpn_flutter: ^1.3.4
+  http: ^1.1.0
+  path_provider: ^2.1.1
+  permission_handler: ^11.3.1
 
   universal_html: ^2.2.4
 dev_dependencies:
